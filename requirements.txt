@@ -1,0 +1,12 @@
+# Meridian Life x Lumen AI - agentic lead nurturing ROI model
+# Run with: streamlit run meridian_lumen_roi_app.py
+
+# The only dependency. The app imports nothing else - the charts and layout
+# are hand-built HTML/CSS, so there is no pandas / altair / plotly here.
+#
+# Floor is 1.39: the sidebar controls are styled through the `st-key-<key>`
+# class Streamlit puts on keyed widget containers, which landed in that
+# release. On anything older the page still works, but the sliders fall back
+# to Streamlit's default red accent instead of the navy house style.
+# Verified against 1.62.0.
+streamlit>=1.39,<2
